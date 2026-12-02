@@ -1,0 +1,24 @@
+[
+  {
+    "dni": "12345678",
+    "clave": "tejido123",
+    "nombres": "María Elena",
+    "apellidos": "Quispe Rojas",
+    "fechaNacimiento": "1956-03-14",
+    "nivel": "inicial",
+    "telefono": "987654321",
+    "correo": "mariaelena.quispe@gmail.com",
+    "direccion": "Av. La Molina 1234, Urb. Santa Patricia",
+    "emergenciaNombre": "Rosa Quispe",
+    "emergenciaParentesco": "Hija",
+    "emergenciaTelefono": "912345678"
+  },
+  {
+    "dni": "11223344",
+    "clave": "cambiar-esta-clave",
+    "rol": "instructora",
+    "nombres": "Victoria",
+    "apellidos": "Lezama Ralli",
+    "nivel": "final"
+  }
+]

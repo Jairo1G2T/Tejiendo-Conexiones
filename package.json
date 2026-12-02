@@ -1,0 +1,27 @@
+{
+  "name": "tejiendo-conexiones",
+  "private": true,
+  "version": "0.2.1",
+  "type": "module",
+  "description": "Plataforma de clases de tejido del CIAM La Molina - Proyecto Tejiendo Conexiones",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:dev": "vite build --mode development",
+    "preview": "vite preview",
+    "crear-participantes": "node --env-file=scripts/.env scripts/crear-participantes.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "7.18.5",
+    "@supabase/supabase-js": "2.119.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.7.0",
+    "vite": "6.4.6"
+  },
+  "engines": {
+    "node": ">=20.6"
+  }
+}
